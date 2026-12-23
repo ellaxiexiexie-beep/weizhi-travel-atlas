@@ -1,0 +1,13 @@
+node_modules/
+dist/
+output/
+.env
+.env.local
+.DS_Store
+*.log
+.playwright-cli/
+
+# Personal travel data and automatic file backups stay on this machine.
+data/*.json
+data/*.bak
+data/*.tmp

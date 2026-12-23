@@ -1,0 +1,1143 @@
+{
+  "destinations": [
+    {
+      "id": "7c153d21-2961-4d0a-96b4-9ee5a0d9a509",
+      "name": "丽江",
+      "englishName": "Lijiang",
+      "countryCode": "CN",
+      "placeCode": "LJG",
+      "airportName": "丽江三义国际机场",
+      "airportNote": "直达机场 · 距古城约 40 分钟",
+      "coordinates": {
+        "lat": 26.855,
+        "lng": 100.2278
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        4,
+        5
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-11-30T13:12:07.264Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-lugu-lake",
+      "name": "泸沽湖",
+      "englishName": "Lugu Lake",
+      "countryCode": "CN",
+      "placeCode": "LJG",
+      "airportName": "丽江三义国际机场",
+      "airportNote": "航班多且省钱 · 杭州直飞航班多、常年低价，落地换大巴/拼车约 4 小时到湖边",
+      "coordinates": {
+        "lat": 27.7167,
+        "lng": 100.7833
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        3,
+        4
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": true,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-16T02:47:01.863Z"
+    },
+    {
+      "id": "dest-hokkaido",
+      "name": "北海道",
+      "englishName": "Hokkaido",
+      "countryCode": "JP",
+      "placeCode": "CTS",
+      "airportName": "札幌新千岁国际机场",
+      "airportNote": "直达札幌新千岁机场 · 小樽/富良野/洞爷湖门户",
+      "coordinates": {
+        "lat": 43.0618,
+        "lng": 141.3545
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        5,
+        7
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": true,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:28:00.000Z"
+    },
+    {
+      "id": "dest-hefei",
+      "name": "合肥",
+      "englishName": "Hefei",
+      "countryCode": "CN",
+      "placeCode": "HFE",
+      "airportName": "合肥新桥国际机场",
+      "airportNote": "杭州出发高铁约 2 小时直达",
+      "coordinates": {
+        "lat": 31.8206,
+        "lng": 117.2272
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        3
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-shanghai",
+      "name": "上海",
+      "englishName": "Shanghai",
+      "countryCode": "CN",
+      "placeCode": "PVG",
+      "airportName": "上海浦东国际机场",
+      "airportNote": "杭州出发高铁约 45 分钟直达",
+      "coordinates": {
+        "lat": 31.2304,
+        "lng": 121.4737
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        3
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-jinan",
+      "name": "济南",
+      "englishName": "Jinan",
+      "countryCode": "CN",
+      "placeCode": "TNA",
+      "airportName": "济南遥墙国际机场",
+      "airportNote": "直达遥墙国际机场 · 泉城门户",
+      "coordinates": {
+        "lat": 36.6512,
+        "lng": 117.1201
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        3
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-bali",
+      "name": "巴厘岛",
+      "englishName": "Bali",
+      "countryCode": "ID",
+      "placeCode": "DPS",
+      "airportName": "巴厘岛伍拉·赖国际机场",
+      "airportNote": "直达伍拉·赖国际机场 · 乌布/库塔/佩尼达岛",
+      "coordinates": {
+        "lat": -8.4095,
+        "lng": 115.1889
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        5,
+        7
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-singapore",
+      "name": "新加坡",
+      "englishName": "Singapore",
+      "countryCode": "SG",
+      "placeCode": "SIN",
+      "airportName": "新加坡樟宜国际机场",
+      "airportNote": "直达樟宜国际机场",
+      "coordinates": {
+        "lat": 1.3521,
+        "lng": 103.8198
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        4,
+        5
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-leeds",
+      "name": "利兹",
+      "englishName": "Leeds",
+      "countryCode": "GB",
+      "placeCode": "LBA",
+      "airportName": "利兹布拉德福德国际机场",
+      "airportNote": "直达利兹布拉德福德机场，或飞曼彻斯特 MAN 火车约 1 小时",
+      "coordinates": {
+        "lat": 53.8008,
+        "lng": -1.5491
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        3,
+        4
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-phuket",
+      "name": "普吉岛",
+      "englishName": "Phuket",
+      "countryCode": "TH",
+      "placeCode": "HKT",
+      "airportName": "普吉国际机场",
+      "airportNote": "直达普吉国际机场",
+      "coordinates": {
+        "lat": 7.8804,
+        "lng": 98.3923
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        5
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-jeju",
+      "name": "济州岛",
+      "englishName": "Jeju Island",
+      "countryCode": "KR",
+      "placeCode": "CJU",
+      "airportName": "济州国际机场",
+      "airportNote": "直达济州国际机场 · 免签海岛",
+      "coordinates": {
+        "lat": 33.4996,
+        "lng": 126.5312
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        4
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": true,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-16T02:47:23.038Z"
+    },
+    {
+      "id": "dest-bangkok",
+      "name": "曼谷",
+      "englishName": "Bangkok",
+      "countryCode": "TH",
+      "placeCode": "BKK",
+      "airportName": "曼谷素万那普国际机场",
+      "airportNote": "直达素万那普国际机场",
+      "coordinates": {
+        "lat": 13.7563,
+        "lng": 100.5018
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        4,
+        5
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-johor-bahru",
+      "name": "新山",
+      "englishName": "Johor Bahru",
+      "countryCode": "MY",
+      "placeCode": "JHB",
+      "airportName": "新山士乃国际机场",
+      "airportNote": "直达士乃机场，也可飞新加坡樟宜 SIN 过关直达（约 1 小时）",
+      "coordinates": {
+        "lat": 1.4927,
+        "lng": 103.7414
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        3
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-penang",
+      "name": "槟城",
+      "englishName": "Penang",
+      "countryCode": "MY",
+      "placeCode": "PEN",
+      "airportName": "槟城国际机场",
+      "airportNote": "直达槟城机场",
+      "coordinates": {
+        "lat": 5.4164,
+        "lng": 100.3327
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        4
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-yangzhou",
+      "name": "扬州",
+      "englishName": "Yangzhou",
+      "countryCode": "CN",
+      "placeCode": "YTY",
+      "airportName": "扬州泰州国际机场",
+      "airportNote": "杭州出发高铁约 2 小时直达",
+      "coordinates": {
+        "lat": 32.3942,
+        "lng": 119.4129
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        3
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-suzhou",
+      "name": "苏州",
+      "englishName": "Suzhou",
+      "countryCode": "CN",
+      "placeCode": "WUX",
+      "airportName": "无锡硕放国际机场",
+      "airportNote": "杭州出发高铁约 1.5 小时直达",
+      "coordinates": {
+        "lat": 31.2989,
+        "lng": 120.5853
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        3
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-ningbo",
+      "name": "宁波",
+      "englishName": "Ningbo",
+      "countryCode": "CN",
+      "placeCode": "NGB",
+      "airportName": "宁波栎社国际机场",
+      "airportNote": "杭州出发高铁约 55 分钟直达",
+      "coordinates": {
+        "lat": 29.8683,
+        "lng": 121.544
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        3
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-urumqi",
+      "name": "乌鲁木齐",
+      "englishName": "Urumqi",
+      "countryCode": "CN",
+      "placeCode": "URC",
+      "airportName": "乌鲁木齐地窝堡国际机场",
+      "airportNote": "新疆主枢纽机场",
+      "coordinates": {
+        "lat": 43.8256,
+        "lng": 87.6168
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        5,
+        7
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-kobe",
+      "name": "神户",
+      "englishName": "Kobe",
+      "countryCode": "JP",
+      "placeCode": "KIX",
+      "airportName": "大阪关西国际机场",
+      "airportNote": "最近国际机场 · 关西机场高速船约 30 分钟或电车约 70 分钟直达三宫",
+      "coordinates": {
+        "lat": 34.6901,
+        "lng": 135.1956
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        4
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-london",
+      "name": "伦敦",
+      "englishName": "London",
+      "countryCode": "GB",
+      "placeCode": "LHR",
+      "airportName": "伦敦希思罗国际机场",
+      "airportNote": "直达希思罗国际机场",
+      "coordinates": {
+        "lat": 51.5072,
+        "lng": -0.1276
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        5,
+        7
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "visited",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:20:00.000Z",
+      "updatedAt": "2026-12-11T02:20:00.000Z"
+    },
+    {
+      "id": "dest-shangri-la",
+      "name": "香格里拉",
+      "englishName": "Shangri-La",
+      "countryCode": "CN",
+      "placeCode": "DIG",
+      "airportName": "迪庆香格里拉机场",
+      "airportNote": "直达机场 · 距独克宗古城约 15 分钟（也可飞丽江转丽香动车）",
+      "coordinates": {
+        "lat": 27.8269,
+        "lng": 99.706
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        4,
+        5
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "wishlist",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:28:00.000Z",
+      "updatedAt": "2026-12-11T02:28:00.000Z"
+    },
+    {
+      "id": "dest-istanbul",
+      "name": "伊斯坦布尔",
+      "englishName": "Istanbul · Turkey",
+      "countryCode": "TR",
+      "placeCode": "IST",
+      "airportName": "伊斯坦布尔国际机场",
+      "airportNote": "直达国际枢纽 · 土耳其与卡帕多奇亚门户",
+      "coordinates": {
+        "lat": 41.0082,
+        "lng": 28.9784
+      },
+      "originAirports": [
+        "HGH",
+        "PVG"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        7,
+        10
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "wishlist",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:28:00.000Z",
+      "updatedAt": "2026-12-11T02:28:00.000Z"
+    },
+    {
+      "id": "dest-italy",
+      "name": "意大利",
+      "englishName": "Italy",
+      "countryCode": "IT",
+      "placeCode": "FCO",
+      "airportName": "罗马菲乌米奇诺国际机场",
+      "airportNote": "推荐入境枢纽 · 罗马/佛罗伦萨/威尼斯高铁串联",
+      "coordinates": {
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "originAirports": [
+        "HGH",
+        "PVG"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        7,
+        10
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "wishlist",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:28:00.000Z",
+      "updatedAt": "2026-12-11T02:28:00.000Z"
+    },
+    {
+      "id": "dest-france",
+      "name": "法国",
+      "englishName": "France",
+      "countryCode": "FR",
+      "placeCode": "CDG",
+      "airportName": "巴黎戴高乐国际机场",
+      "airportNote": "直达国际枢纽 · 巴黎与南法高铁串联",
+      "coordinates": {
+        "lat": 48.8566,
+        "lng": 2.3522
+      },
+      "originAirports": [
+        "HGH",
+        "PVG"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        7,
+        10
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "wishlist",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:28:00.000Z",
+      "updatedAt": "2026-12-11T02:28:00.000Z"
+    },
+    {
+      "id": "dest-switzerland",
+      "name": "瑞士",
+      "englishName": "Switzerland",
+      "countryCode": "CH",
+      "placeCode": "ZRH",
+      "airportName": "苏黎世国际机场",
+      "airportNote": "直达国际枢纽 · SBB 铁路串联因特拉肯/采尔马特/卢塞恩",
+      "coordinates": {
+        "lat": 46.8182,
+        "lng": 8.2275
+      },
+      "originAirports": [
+        "HGH",
+        "PVG"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        7,
+        10
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "wishlist",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:28:00.000Z",
+      "updatedAt": "2026-12-11T02:28:00.000Z"
+    },
+    {
+      "id": "dest-gansu",
+      "name": "甘肃",
+      "englishName": "Gansu",
+      "countryCode": "CN",
+      "placeCode": "LHW",
+      "airportName": "兰州中川国际机场",
+      "airportNote": "甘肃主枢纽（也可直飞敦煌 DNH / 张掖 YZY 走河西走廊）",
+      "coordinates": {
+        "lat": 39.4,
+        "lng": 98.5
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        5,
+        7
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "wishlist",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:28:00.000Z",
+      "updatedAt": "2026-12-11T02:28:00.000Z"
+    },
+    {
+      "id": "dest-qinghai",
+      "name": "青海",
+      "englishName": "Qinghai",
+      "countryCode": "CN",
+      "placeCode": "XNN",
+      "airportName": "西宁曹家堡国际机场",
+      "airportNote": "青海主枢纽 · 青海湖、茶卡盐湖与青甘环线起点",
+      "coordinates": {
+        "lat": 36.8972,
+        "lng": 100.1944
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        5,
+        7
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "wishlist",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:28:00.000Z",
+      "updatedAt": "2026-12-11T02:28:00.000Z"
+    },
+    {
+      "id": "dest-xinjiang",
+      "name": "新疆",
+      "englishName": "Xinjiang",
+      "countryCode": "CN",
+      "placeCode": "YIN",
+      "airportName": "伊宁机场",
+      "airportNote": "伊犁草原门户（也可飞乌鲁木齐 URC 中转阿勒泰 AAT / 喀纳斯 KJI / 喀什 KHG）",
+      "coordinates": {
+        "lat": 43.9169,
+        "lng": 81.3242
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        7,
+        10
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "wishlist",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:28:00.000Z",
+      "updatedAt": "2026-12-11T02:28:00.000Z"
+    },
+    {
+      "id": "dest-tibet",
+      "name": "西藏",
+      "englishName": "Tibet · Lhasa",
+      "countryCode": "CN",
+      "placeCode": "LXA",
+      "airportName": "拉萨贡嘎国际机场",
+      "airportNote": "西藏主枢纽（也可飞林芝 LZY 走拉林动车入藏）",
+      "coordinates": {
+        "lat": 29.65,
+        "lng": 91.1
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        7,
+        10
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "wishlist",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:32:30.000Z",
+      "updatedAt": "2026-12-11T02:32:30.000Z"
+    },
+    {
+      "id": "dest-new-zealand",
+      "name": "新西兰",
+      "englishName": "New Zealand",
+      "countryCode": "NZ",
+      "placeCode": "AKL",
+      "airportName": "奥克兰国际机场",
+      "airportNote": "新西兰主枢纽（转机皇后镇 ZQN / 基督城 CHC 游南岛最方便）",
+      "coordinates": {
+        "lat": -41.5,
+        "lng": 172.8
+      },
+      "originAirports": [
+        "HGH",
+        "PVG"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        10,
+        14
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "wishlist",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:53:00.000Z",
+      "updatedAt": "2026-12-11T02:53:00.000Z"
+    },
+    {
+      "id": "dest-australia",
+      "name": "澳大利亚",
+      "englishName": "Australia",
+      "countryCode": "AU",
+      "placeCode": "SYD",
+      "airportName": "悉尼金斯福德·史密斯国际机场",
+      "airportNote": "澳洲主枢纽（也可直飞墨尔本 MEL 走大洋路或凯恩斯 CNS 看大堡礁）",
+      "coordinates": {
+        "lat": -33.8688,
+        "lng": 151.2093
+      },
+      "originAirports": [
+        "HGH",
+        "PVG"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        10,
+        14
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "wishlist",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:53:00.000Z",
+      "updatedAt": "2026-12-11T02:53:00.000Z"
+    },
+    {
+      "id": "dest-taiwan",
+      "name": "台湾",
+      "englishName": "Taiwan · Taipei",
+      "countryCode": "TW",
+      "placeCode": "TPE",
+      "airportName": "台北桃园国际机场",
+      "airportNote": "直达桃园/松山枢纽（高铁与台铁可轻松环岛串联台北/花莲/垦丁）",
+      "coordinates": {
+        "lat": 24.15,
+        "lng": 120.95
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        5,
+        7
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "wishlist",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "",
+        "links": [],
+        "checklist": [],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T02:55:30.000Z",
+      "updatedAt": "2026-12-11T02:55:30.000Z"
+    },
+    {
+      "id": "dest-namtso",
+      "name": "纳木错 · 圣象天门",
+      "englishName": "Namtso · Elephant Trunk Gate",
+      "countryCode": "CN",
+      "placeCode": "LXA",
+      "airportName": "拉萨贡嘎国际机场",
+      "airportNote": "① 先飞拉萨贡嘎国际机场（LXA，杭州经成都/重庆中转常更省） → ② 机场大巴/打车约 1 小时进拉萨市区休整 1—2 天适应高反 → ③ 从拉萨包车/跟团/自驾经当雄翻越那根拉山口，约 4.5—5 小时直达纳木错北岸圣象天门",
+      "coordinates": {
+        "lat": 30.882,
+        "lng": 90.453
+      },
+      "originAirports": [
+        "HGH"
+      ],
+      "budgetCny": null,
+      "preferredDays": [
+        6,
+        7
+      ],
+      "recommendedMonths": [],
+      "seasonNote": "",
+      "status": "wishlist",
+      "revisit": false,
+      "connections": [],
+      "guide": {
+        "markdown": "## 杭州出发抵达规划\n\n1. **大交通（飞哪里）**：杭州萧山（HGH）飞 **拉萨贡嘎国际机场（LXA）**，通常经成都天府/重庆江北中转价格更优惠；若想缓适应高反，也可飞 **林芝（LZY）** 再乘拉林动车 3.5 小时到拉萨。\n2. **高反适应（强烈建议）**：落地先乘机场大巴或打车（约 1 小时）进拉萨市区，休整 1—2 天适应海拔 3650 米后再前往纳木错（海拔约 4718 米）。\n3. **前往纳木错 / 圣象天门**：拉萨出发包车 / 拼车 / 自驾走青藏线 G109 经当雄县，翻越那根拉山口，**约 4.5—5 小时**抵达纳木错北岸（环湖游建议安排 2 天 1 晚）。\n\n> **行前提醒**：纳木错北岸「圣象天门」景区因生态保护曾有阶段性管控，出发前请务必核实当地文旅/当雄县最新开放公告；若北岸暂未开放，可先游纳木错南岸扎西半岛。",
+        "links": [],
+        "checklist": [
+          {
+            "id": "chk-namtso-1",
+            "text": "出发前核实纳木错北岸圣象天门最新开放与预约政策",
+            "done": false
+          },
+          {
+            "id": "chk-namtso-2",
+            "text": "在拉萨市区先休整 1—2 天适应高反，备便携氧气与防风保暖冲锋衣",
+            "done": false
+          }
+        ],
+        "itinerary": []
+      },
+      "createdAt": "2026-12-11T09:55:00.000Z",
+      "updatedAt": "2026-12-11T09:55:00.000Z"
+    }
+  ],
+  "flights": {},
+  "meta": {
+    "serpApiConfigured": false,
+    "serverTime": "2026-12-23T08:18:16.038403+00:00",
+    "quota": {
+      "monthlyLimit": 250,
+      "autoLimit": 200,
+      "usedThisMonth": 0,
+      "remainingThisMonth": 250
+    }
+  }
+}
